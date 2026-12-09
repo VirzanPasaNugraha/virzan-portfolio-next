@@ -72,6 +72,15 @@ function About() {
       documentationUrl:
         "https://www.instagram.com/kkn_desanagrak26/",
     },
+        {
+      id: 3,
+      title: "Staff Quality Assurance (Magang)",
+      organization: "PT Kingduan Industrial Indonesia",
+      year: "Okt 2026 — Sekarang",
+      image: "/profile/magang-qa.jpeg",
+      description:
+        "Menjalani magang sebagai Staff Quality Assurance di perusahaan manufaktur spare part motor dan mobil di Cimanggung, Sumedang — mendukung kegiatan audit mutu, membuat dan memperbarui checksheet inspeksi, membantu pengolahan data menggunakan Minitab, mengikuti proses penanganan klaim customer, serta mendukung sidak implementasi sistem di lapangan untuk menjaga konsistensi kualitas produk.",
+    },
   ];
 
   return (
